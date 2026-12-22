@@ -10,10 +10,10 @@ reading_time: false
 <hr>
 
 <div style="display: flex; justify-content: space-between; align-items: baseline;">
-  <div><strong>Ulsan National Institute of Science and Technology (UNIST)</strong></div>
+  <div><strong>Ulsan National Institute of Science and Technology</strong></div>
   <div><em>Mar. 2027 – Present</em></div>
 </div>
-<em>Department of Civil, Urban, Earth, and Environmental Engineering</em><br>
+<em>UNIST</em><br>
 <em>Environmental Science and Engineering, Ph.D.</em><br> 
 <strong>Supervisors:</strong> <em>Jungho Im</em><br>
 <em>Ulsan, South Korea</em>
