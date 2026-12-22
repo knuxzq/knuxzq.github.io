@@ -10,11 +10,22 @@ reading_time: false
 <hr>
 
 <div style="display: flex; justify-content: space-between; align-items: baseline;">
+  <div><strong>Ulsan National Institute of Science and Technology (UNIST)</strong></div>
+  <div><em>Mar. 2027 – Present</em></div>
+</div>
+<em>Department of Civil, Urban, Earth, and Environmental Engineering</em><br>
+<em>Environmental Science and Engineering, Ph.D.</em><br> 
+<strong>Supervisors:</strong> <em>Jungho Im</em><br>
+<em>Ulsan, South Korea</em>
+
+<hr>
+
+<div style="display: flex; justify-content: space-between; align-items: baseline;">
   <div><strong>Kyungpook National University</strong></div>
   <div><em>Mar. 2024 – Mar. 2026</em></div>
 </div>
-<em>Graduate School, M.S.</em><br>
-<em>Robot and Smart System Engineering & AI-Converged Safety</em><br>
+<em>Graduate School</em><br>
+<em>Robot and Smart System Engineering & AI-Converged Safety, M.S.</em><br>
 <strong>GPA:</strong> 4.02 / 4.3<br>  
 <strong>Supervisors:</strong> <em>Bubryur Kim</em><br>
 <em>Daegu, South Korea</em>
@@ -25,8 +36,8 @@ reading_time: false
   <div><strong>North University of China</strong></div>
   <div><em>Sep. 2019 – Jun. 2023</em></div>
 </div>
-<em>College of Information and Business, B.S.</em><br>
-<em>Computer Science and Engineering</em><br>
+<em>College of Information and Business</em><br>
+<em>Computer Science and Engineering, B.S.</em><br>
 <strong>GPA:</strong> 3.35 / 4.0<br>
 <strong>Thesis Supervisors:</strong> <em>Yingliang Zhao</em><br>
 <em>Jinzhong, China</em>
@@ -38,7 +49,7 @@ reading_time: false
 
 <div style="display: flex; justify-content: space-between; align-items: baseline;">
   <div><strong>Researcher</strong></div>
-  <div><em>Dec. 2025 – Present</em></div>
+  <div><em>Dec. 2025 – Feb. 2027</em></div>
 </div>
 <em>Ulsan National Institute of Science and Technology (UNIST)</em><br>
 <em>Ulsan, South Korea</em>
