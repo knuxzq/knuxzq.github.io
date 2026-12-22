@@ -10,8 +10,8 @@ reading_time: false
 <hr>
 
 <div style="display: flex; justify-content: space-between; align-items: baseline;">
-  <div><strong>Ulsan National Institute of Science and Technology</strong></div><br> 
-  <div><strong>UNIST</strong></div>
+  <em>Ulsan National Institute of Science and Technology</em><br>
+  <div><strong>(UNIST)</strong></div>
   <div><em>Mar. 2027 – Present</em></div>
 </div>
 <em>Environmental Science and Engineering, Ph.D.</em><br> 
