@@ -8,9 +8,8 @@ reading_time: false
 ## Education 📖
 
 <hr>
-
+<em>Ulsan National Institute of Science and Technology</em><br>
 <div style="display: flex; justify-content: space-between; align-items: baseline;">
-  <em>Ulsan National Institute of Science and Technology</em><br>
   <div><strong>(UNIST)</strong></div>
   <div><em>Mar. 2027 – Present</em></div>
 </div>
