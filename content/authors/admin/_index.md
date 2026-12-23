@@ -48,7 +48,7 @@ highlight_name: true
 # Author's website URL
 website: ""
 ---
-Hi! I'm Ziqiang Xu.🤓 I'm currently a Ph.D. student at Department of Civil, Urban, Earth and Environmental Engineering, [Ulsan National Institute of Science and Technology(UNIST)](https://www.unist.ac.kr/). Previously, I received my Master’s degree in Robot and Smart System Engineering (double major in AI-Converged Safety) from [Kyungpook National University](https://en.knu.ac.kr/main/main.htm). My research interests include Computer vision, Remote sensing, and Agentic AI. You can find more detailed information in my [CV](/uploads/resume.pdf).
+Hi! I'm Ziqiang Xu.🤓 I'm currently a Ph.D. student at [Ulsan National Institute of Science and Technology(UNIST)](https://www.unist.ac.kr/). Previously, I received my Master’s degree in Robot and Smart System Engineering (double major in AI-Converged Safety) from [Kyungpook National University](https://en.knu.ac.kr/main/main.htm). My research interests include Computer vision, Remote sensing, and Agentic AI. You can find more detailed information in my [CV](/uploads/resume.pdf).
 
 I have completed several projects, including:
 
