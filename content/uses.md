@@ -10,8 +10,8 @@ reading_time: false
 <hr>
 <em><strong>Ulsan National Institute of Science and Technology</strong></em><br>
 <div style="display: flex; justify-content: space-between; align-items: baseline;">
-  <div><em>UNIST</em></div>
-  <div><em>Mar. 2027 – Present</em></div>
+  <div><em>(UNIST)</em></div>
+  <div><em>Since Mar. 2027</em></div>
 </div>
 <em>Environmental Science and Engineering, Ph.D.</em><br> 
 <strong>Supervisors:</strong> <em>Jungho Im</em><br>
