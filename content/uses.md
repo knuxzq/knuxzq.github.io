@@ -8,9 +8,9 @@ reading_time: false
 ## Education 📖
 
 <hr>
-<em>Ulsan National Institute of Science and Technology</em><br>
+<em><strong>Ulsan National Institute of Science and Technology</strong></em><br>
 <div style="display: flex; justify-content: space-between; align-items: baseline;">
-  <div><strong>(UNIST)</strong></div>
+  <div><em>UNIST</em></div>
   <div><em>Mar. 2027 – Present</em></div>
 </div>
 <em>Environmental Science and Engineering, Ph.D.</em><br> 
